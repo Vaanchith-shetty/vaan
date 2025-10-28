@@ -1,0 +1,38 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+}
+header{
+    background-color:black;
+    color:white;
+    text-align:center;
+    padding:2rem 0 ;
+}
+main{
+    padding:5rem;
+    
+}
+.profile{
+    display: flex;
+    text-align:center;
+    padding:1rem;
+    background-color: rgba(0, 0, 0, 0.337);
+    padding-bottom: 0.5rem;
+    border-radius: 30px;
+}
+.photo img{
+    border-radius: 50%;
+}
+footer{
+    background-color:black;
+    color:white;
+    position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+}
